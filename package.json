@@ -1,0 +1,22 @@
+{
+  "name": "stopwatch-web-app",
+  "version": "1.0.0",
+  "description": "Modern and interactive Stopwatch Web Application with futuristic UI",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "stopwatch",
+    "timer",
+    "web-app",
+    "modern-ui"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "devDependencies": {}
+}
